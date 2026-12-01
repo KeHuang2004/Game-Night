@@ -1,8 +1,6 @@
 # Game Night · Board Game Finder
 
-**English** · [简体中文](README.zh.md)
-
-Game Night is an EE6405 course project that helps a group choose a board game, understand its rules, and start a guided first game. It includes a bilingual catalog of **235 games** and runs locally as a single FastAPI service serving both the web UI and the API. The website opens directly without an application login.
+Game Night helps a group choose a board game, understand its rules, and start a guided first game. It includes a bilingual catalog of **235 games** and runs locally as a single FastAPI service serving both the web UI and the API. The website opens directly without an application login.
 
 ## What you can do
 
@@ -47,7 +45,7 @@ Run `python start.py` in an active environment, or `.\.venv\Scripts\python.exe s
 | Page | Address |
 | --- | --- |
 | English | [127.0.0.1:8001/en/](http://127.0.0.1:8001/en/) |
-| 中文 | [127.0.0.1:8001/zh/](http://127.0.0.1:8001/zh/) |
+| Chinese | [127.0.0.1:8001/zh/](http://127.0.0.1:8001/zh/) |
 | Health | [127.0.0.1:8001/health](http://127.0.0.1:8001/health) |
 | OpenAPI UI | [127.0.0.1:8001/docs](http://127.0.0.1:8001/docs) |
 
