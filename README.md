@@ -1,5 +1,7 @@
 # Game Night · Board Game Finder
 
+**English** · [简体中文](README.zh.md)
+
 Game Night helps a group choose a board game, understand its rules, and start a guided first game. It includes a bilingual catalog of **235 games** and runs locally as a single FastAPI service serving both the web UI and the API. The website opens directly without an application login.
 
 ## What you can do
